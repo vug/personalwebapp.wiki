@@ -3,15 +3,28 @@
 Inspired by [this personal page](http://www.jamesharding.ca/).
 
 - Have a simple homepage with links to
- - About: introduction, resume
- - Music
- - Projects
- - Blog
+ - About: introduction, downloadable resume
+ - Music: Sakareller and my personal music projects
+ - Projects: Everything I made!
+ - Blog: Flask and markdown based blogging system
+  - [Using the markdown language | Flask (A Python Microframework)](http://flask.pocoo.org/snippets/19/)
+  - [Python Markdown](http://pythonhosted.org/Markdown/)
+ - Contact: social media accounts
 - Subpages have a main template where main links are shown at the bottom with tiny icons. Non distractive interface
 - So, I need two base templates. 
  1. One that includes all Javascript and CSS
  1. Another for subpages
-- Don't use bootstrap. Do the layout using CSS flex.
+- Don't use bootstrap. Do the layout using CSS flexbox.
+ - [Using CSS flexible boxes - CSS | MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Using_CSS_flexible_boxes)
+ - [Holy Grail Layout — Solved by Flexbox — Cleaner, hack-free CSS](https://philipwalton.github.io/solved-by-flexbox/demos/holy-grail/)
+ - [Modern web layout with flexbox | Webdesigner Depot](http://www.webdesignerdepot.com/2015/09/modern-web-layout-with-flexbox/)
+ - [Solved by Flexbox — Cleaner, hack-free CSS](https://philipwalton.github.io/solved-by-flexbox/)
+ - [Mastering CSS Layout with Flexbox](http://www.sketchingwithcss.com/samplechapter/)
+ - [Laying Out A Flexible Future For Web Design With Flexbox – Smashing Magazine](https://www.smashingmagazine.com/2015/08/flexible-future-for-web-design-with-flexbox/)
+ - [Flexbox Layouts](https://davidwalsh.name/flexbox-layouts)
+ - [A Complete Guide to Flexbox | CSS-Tricks](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+ - [The web designer's guide to flexbox | Creative Bloq](http://www.creativebloq.com/web-design/solve-layout-problems-flexbox-21619093)
 - Use good typography. Choose matching google fonts
 - Use a [subtle pattern](http://subtlepatterns.com/) such as "[handmade paper](http://subtlepatterns.com/handmade-paper/)"
 - Use normalizer
+- Try [wireframe](https://wireframe.cc/) designing
