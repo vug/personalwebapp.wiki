@@ -8,6 +8,9 @@
 
 ## TODO
 
+- Put a border-bottom to the selected page's navigation button
+ - darker color than the hover one
+ - don't touch the flex grow size
 - Subpages have a main template where main links are shown at the bottom with tiny icons. Non distractive interface
 - So, I need two base templates. 
  1. One that includes all Javascript and CSS
