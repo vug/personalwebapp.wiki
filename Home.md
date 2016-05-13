@@ -1,19 +1,30 @@
+# Blog
+
+ - Blog: Flask and markdown based blogging system
+ - [Using the markdown language | Flask (A Python Microframework)](http://flask.pocoo.org/snippets/19/)
+ - [Python Markdown](http://pythonhosted.org/Markdown/)
+
 # Layout
 
-Inspired by [this personal page](http://www.jamesharding.ca/).
+## TODO
 
-- Have a simple homepage with links to
- - About: introduction, downloadable resume
- - Music: Sakareller and my personal music projects
- - Projects: Everything I made!
- - Blog: Flask and markdown based blogging system
-  - [Using the markdown language | Flask (A Python Microframework)](http://flask.pocoo.org/snippets/19/)
-  - [Python Markdown](http://pythonhosted.org/Markdown/)
- - Contact: social media accounts
 - Subpages have a main template where main links are shown at the bottom with tiny icons. Non distractive interface
 - So, I need two base templates. 
  1. One that includes all Javascript and CSS
  1. Another for subpages
+- Try [wireframe](https://wireframe.cc/) designing
+- Use good typography. Choose matching google fonts
+- import palette to generate random color palettes
+- How to do the navigation in content pages. For example music has to be split into Sakareller, Personal and Axel & Rey
+
+## Done
+- Inspired by [this personal page](http://www.jamesharding.ca/).
+- Have a simple homepage with links to
+ - About: introduction, downloadable resume
+ - Music: Sakareller and my personal music projects
+ - Projects: Everything I made!
+ - Blog: where I share ideas
+ - Contact: social media accounts
 - Don't use bootstrap. Do the layout using CSS flexbox.
  - [Using CSS flexible boxes - CSS | MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Using_CSS_flexible_boxes)
  - [Holy Grail Layout — Solved by Flexbox — Cleaner, hack-free CSS](https://philipwalton.github.io/solved-by-flexbox/demos/holy-grail/)
@@ -24,7 +35,5 @@ Inspired by [this personal page](http://www.jamesharding.ca/).
  - [Flexbox Layouts](https://davidwalsh.name/flexbox-layouts)
  - [A Complete Guide to Flexbox | CSS-Tricks](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
  - [The web designer's guide to flexbox | Creative Bloq](http://www.creativebloq.com/web-design/solve-layout-problems-flexbox-21619093)
-- Use good typography. Choose matching google fonts
 - Use a [subtle pattern](http://subtlepatterns.com/) such as "[handmade paper](http://subtlepatterns.com/handmade-paper/)"
 - Use normalizer
-- Try [wireframe](https://wireframe.cc/) designing
