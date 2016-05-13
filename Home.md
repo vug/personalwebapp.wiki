@@ -15,7 +15,10 @@
 - Try [wireframe](https://wireframe.cc/) designing
 - Use good typography. Choose matching google fonts
 - import palette to generate random color palettes
-- How to do the navigation in content pages. For example music has to be split into Sakareller, Personal and Axel & Rey
+- How to do the navigation in content pages? For example music has to be split into Sakareller, Personal and Axel & Rey
+ - Use tabs
+ - Replace the top navigation bar with content page's subpages
+ - When clicked/hovered show a dropdown menu
 
 ## Done
 - Inspired by [this personal page](http://www.jamesharding.ca/).
