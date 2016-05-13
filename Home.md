@@ -8,6 +8,7 @@
 
 ## TODO
 
+- Hidden blog post editor page where I can type markdown code of the selected post
 - Put a border-bottom to the selected page's navigation button
  - darker color than the hover one
  - don't touch the flex grow size
