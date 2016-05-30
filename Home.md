@@ -1,3 +1,13 @@
+# Installation
+```
+sudo apt-get install -y libffi-dev
+sudo apt-get install -y libssl-dev
+``` 
+
+(needed for misaka which uses cffi)
+
+Supervisor configuration `vim /etc/supervisor/conf.d/personalwebapp.conf`
+
 # Blog
 
  - Blog: Flask and markdown based blogging system
