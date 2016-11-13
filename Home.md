@@ -16,6 +16,9 @@
   - On Unix install `sudo apt-get install -y libffi-dev libssl-dev`
 - `pip install -r requirements.txt`
 
+## Developer
+- `sudo apt-get install sqlite3`
+
 # Initialization
 
 Create `secret_key` for Flask-Login security features, create SQLite database, create at least one user to be able to write blog posts.
