@@ -17,7 +17,15 @@
 - `pip install -r requirements.txt`
 
 ## Developer
-- `sudo apt-get install sqlite3`
+
+# sqlite3 from command-line
+```
+sudo apt-get install sqlite3
+sqlite3 app.db
+SELECT * from sqlite_master;
+SELECT name FROM sqlite_master WHERE type='table';
+SELECT * FROM user;
+```
 
 # Initialization
 
