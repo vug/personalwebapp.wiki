@@ -17,9 +17,35 @@ sudo apt-get install -y libssl-dev
 
 Supervisor configuration `vim /etc/supervisor/conf.d/personalwebapp.conf`
 
-# Run WebApp
+# Run Application
 
-`python runserver.py`
+- `python runserver.py`  runs in default port 8000
+- `python runserver.py --port 8888`  to set the port number
+- `gunicorn wsgi:app`  runs the app via gunicorn webserver
+- `gunicorn -b :5000 wsgi:app`  set the port in gunicorn
+
+# Deployment on EC2
+
+Supervisor configuration file `sudo vim /etc/supervisor/conf.d/personalwebapp.conf`
+
+```
+command = /home/ubuntu/.virtualenvs/personalwebapp/bin/gunicorn wsgi:app -w 3
+directory = /home/ubuntu/personalwebapp
+user = ubuntu
+stdout_logfile = /home/ubuntu/personalwebapp/logs/gunicorn/gunicorn_stdout.log
+stderr_logfile = /home/ubuntu/personalwebapp/logs/gunicorn/gunicorn_stderr.log
+redirect_stderr = True
+```
+
+Supervisor commands
+
+```
+sudo supervisorctl reread
+sudo supervisorctl update
+sudo supervisorctl start personalwebapp
+sudo supervisorctl stop personalwebapp
+sudo supervisorctl restart personalwebapp
+```
 
 # Blog
 
