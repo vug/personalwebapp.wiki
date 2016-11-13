@@ -1,21 +1,31 @@
-# Development on Windows
-
+# Repository
 - Clone repository `git clone https://github.com/vug/personalwebapp.git`
-- Create a new virtual environment via Anaconda `conda create --name personalwebapp python=3.5`
+
+# Virtual environment
+
+## Anaconda
+
+- Create a new virtual `conda create --name personalwebapp python=3.5`
 - Activate environment `activate personalwebapp`
-- Install [Microsoft Visual C++ Build Tools](http://landinghub.visualstudio.com/visual-cpp-build-tools) (needed to install Flask-Misaka)
+- Deactive environment `deactivate`
+
+# Dependencies
+
+- mikasa dependencies
+  - On Windows install [Microsoft Visual C++ Build Tools](http://landinghub.visualstudio.com/visual-cpp-build-tools) 
+  - On Unix install `sudo apt-get install -y libffi-dev libssl-dev`
 - `pip install -r requirements.txt`
 
+# Initialization
 
-# Installation on Unix-like server
+Create `secret_key` for Flask-Login security features, create SQLite database, create at least one user to be able to write blog posts.
+
 ```
-sudo apt-get install -y libffi-dev
-sudo apt-get install -y libssl-dev
-``` 
+python manage.py gen_secret
+python manage.py create_db
+python manage.py create_user --email johndoe@mail.com --password pass --fullname "John Doe"
+```
 
-(needed for misaka which uses cffi)
-
-Supervisor configuration `vim /etc/supervisor/conf.d/personalwebapp.conf`
 
 # Run Application
 
@@ -24,7 +34,9 @@ Supervisor configuration `vim /etc/supervisor/conf.d/personalwebapp.conf`
 - `gunicorn wsgi:app`  runs the app via gunicorn webserver
 - `gunicorn -b :5000 wsgi:app`  set the port in gunicorn
 
-# Deployment on EC2
+# Supervisor
+
+## Configuration
 
 Supervisor configuration file `sudo vim /etc/supervisor/conf.d/personalwebapp.conf`
 
@@ -37,6 +49,7 @@ stderr_logfile = /home/ubuntu/personalwebapp/logs/gunicorn/gunicorn_stderr.log
 redirect_stderr = True
 ```
 
+## Usage
 Supervisor commands
 
 ```
