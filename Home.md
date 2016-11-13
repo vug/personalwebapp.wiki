@@ -11,20 +11,27 @@
 
 # Dependencies
 
+## Production
+
 - mikasa dependencies
   - On Windows install [Microsoft Visual C++ Build Tools](http://landinghub.visualstudio.com/visual-cpp-build-tools) 
   - On Unix install `sudo apt-get install -y libffi-dev libssl-dev`
 - `pip install -r requirements.txt`
 
-## Developer
+## Development
 
-# sqlite3 from command-line
+### SQLite from command-line
+
+Install [sqlite3](https://www.sqlite.org/cli.html) `sudo apt-get install sqlite3`
+Connect to local sqlite database file `sqlite3 app.db`
+
+Some commands
+
 ```
-sudo apt-get install sqlite3
-sqlite3 app.db
 SELECT * from sqlite_master;
 SELECT name FROM sqlite_master WHERE type='table';
 SELECT * FROM user;
+.exit
 ```
 
 # Initialization
