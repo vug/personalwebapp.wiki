@@ -6,8 +6,8 @@
 ## Anaconda
 
 - Create a new virtual `conda create --name personalwebapp python=3.5`
-- Activate environment `activate personalwebapp`
-- Deactive environment `deactivate`
+- Activate environment. Windows: `activate personalwebapp`, OSX: `source activate personalwebapp`
+- Deactive environment. Windows: `deactivate personalwebapp`, OSX: `source deactivate personalwebapp`
 
 # Dependencies
 
