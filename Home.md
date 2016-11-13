@@ -1,4 +1,13 @@
-# Installation
+# Development on Windows
+
+- Clone repository `git clone https://github.com/vug/personalwebapp.git`
+- Create a new virtual environment via Anaconda `conda create --name personalwebapp python=3.5`
+- Activate environment `activate personalwebapp`
+- Install [Microsoft Visual C++ Build Tools](http://landinghub.visualstudio.com/visual-cpp-build-tools) (needed to install Flask-Misaka)
+- `pip install -r requirements.txt`
+
+
+# Installation on Unix-like server
 ```
 sudo apt-get install -y libffi-dev
 sudo apt-get install -y libssl-dev
@@ -7,6 +16,10 @@ sudo apt-get install -y libssl-dev
 (needed for misaka which uses cffi)
 
 Supervisor configuration `vim /etc/supervisor/conf.d/personalwebapp.conf`
+
+# Run WebApp
+
+`python runserver.py`
 
 # Blog
 
