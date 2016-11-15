@@ -9,6 +9,22 @@
 - Activate environment. Windows: `activate personalwebapp`, OSX: `source activate personalwebapp`
 - Deactive environment. Windows: `deactivate personalwebapp`, OSX: `source deactivate personalwebapp`
 
+## Ubuntu
+
+There is no Python 3.5 in `apt-get`. Download source code of release, for example [Python Release Python 3\.5\.2 \| Python\.org](https://www.python.org/ftp/python/3.5.2/Python-3.5.2.tgz), from https://www.python.org/downloads/
+
+```
+cd ~
+wget https://www.python.org/ftp/python/3.5.2/Python-3.5.2.tgz
+tar -zvxf Python-3.5.2.tgz
+mkdir python35
+cd Python-3.5.2/
+./configure --prefix=$HOME/python35
+make
+make install
+```
+Now we have a working Python 3.5 executable at `~/python35/bin/python`. Use that to create a new virtual environment. `mkvirtualenv personalwebapp -p ~/python35/bin/python3`.
+
 # Dependencies
 
 ## Production
@@ -76,6 +92,19 @@ sudo supervisorctl update
 sudo supervisorctl start personalwebapp
 sudo supervisorctl stop personalwebapp
 sudo supervisorctl restart personalwebapp
+```
+
+# Misc
+
+## SSH to EC2
+
+create `~/.ssh/config` file on development machine to establish ssh connections easier.
+
+```
+Host mywebserver
+    HostName IP_OF_EC2_INSTANCE
+    User ubuntu # or ec2-user depending on the choice of AMI
+    IdentityFile ~/.ssh/PRIVATE_KEY_FILE.pem
 ```
 
 # Blog
