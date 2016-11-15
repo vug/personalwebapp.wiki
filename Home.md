@@ -13,13 +13,15 @@
 
 There is no Python 3.5 in `apt-get`. Download source code of release, for example [Python Release Python 3\.5\.2 \| Python\.org](https://www.python.org/ftp/python/3.5.2/Python-3.5.2.tgz), from https://www.python.org/downloads/
 
+First install the sqlite dependencies `sudo apt-get install libsqlite3-dev`
+
 ```
 cd ~
 wget https://www.python.org/ftp/python/3.5.2/Python-3.5.2.tgz
 tar -zvxf Python-3.5.2.tgz
 mkdir python35
 cd Python-3.5.2/
-./configure --prefix=$HOME/python35
+./configure --prefix=$HOME/python35 --enable-loadable-sqlite-extensions
 make
 make install
 ```
