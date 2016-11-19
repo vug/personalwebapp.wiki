@@ -62,6 +62,10 @@ python manage.py create_db
 python manage.py create_user --email johndoe@mail.com --password pass --fullname "John Doe"
 ```
 
+# Unit Tests
+
+At the project root directory, run `python -m unittest tests` or `python -m unittest --verbose tests`
+
 
 # Run Application
 
