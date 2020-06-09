@@ -6,6 +6,18 @@
  - [Using the markdown language | Flask (A Python Microframework)](http://flask.pocoo.org/snippets/19/)
  - [Python Markdown](http://pythonhosted.org/Markdown/)
 
+# Go Access Dashboard
+
+* get source code link from: https://goaccess.io/
+* `wget` link
+* `tar xzvf` archive file
+* `./configure --enable-utf8`
+* `make`
+* `sudo make install`
+* check version `goaccess --version` (right now 1.4)
+* visit: http://www.veliugurguney.com/log_report Controller is at: <a href="https://github.com/vug/personalwebapp/blob/master/views/simple_routes.py">personalwebapp/simple_routes.py at master · vug/personalwebapp</a>
+  * which runs `goaccess -f /home/ubuntu/personalwebapp/logs/nginx/access.log -a -o /home/ubuntu/personalwebapp/instance/report.html`
+
 # Layout
 
 ## TODO
